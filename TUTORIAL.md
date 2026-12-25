@@ -81,3 +81,16 @@
 - 混元hy4-preview干点简单活三倍。
 - Qwen Flash低价三倍、Max十倍。
 - 简单活低倍率，复杂活高倍率。实时余额调用明细随时可查。
+
+
+## 十一、一键配置模型组
+
+不用一个个手动添加模型，下载现成的 `models.json`，换上自己的密钥，整套模型一次配好。
+
+1. 下载 [models.json](https://github.com/cqy123321/keg-api-prices/blob/main/models.json)。
+2. 用文本编辑器打开，把文件里所有的“填你的KEG密钥”替换成你在控制台创建的 API 密钥（注意是密钥，不是卡密），保存。
+3. 把改好的内容复制到 WorkBuddy 的 `models.json`：如果 WorkBuddy 还没有这个文件，直接新建一个 `models.json` 放进去；如果已经有，就把下载文件里的 `models` 数组合并进现有的 `models` 数组，`id` 相同的模型用新内容更新，不同的保留不动，不要整份覆盖掉你原来配好的模型。
+4. 完全退出 WorkBuddy，再重新打开（重启后才生效）。
+5. 打开模型选择，在自定义分组里会出现一整套以 `x-` 开头的模型，包括 DeepSeek、GLM、Kimi、混元、Qwen、MiniMax 等。
+
+整套模型共用同一份 KEG 积分和同一个密钥，按任务随时切换模型即可，不用为每个模型单独配置、单独充值。
